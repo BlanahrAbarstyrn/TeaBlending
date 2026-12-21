@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://coamdfmft5rm6"]
+
+[ext_resource type="Texture2D" uid="uid://x36rppqu4j70" path="res://Assets/Particles/star_04.png" id="1_88uwd"]
+
+[sub_resource type="Gradient" id="Gradient_wjuqk"]
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 1)
+
+[node name="FlowerParticleEffects" type="CPUParticles2D" unique_id=857549737]
+amount = 80
+texture = ExtResource("1_88uwd")
+lifetime = 2.0
+speed_scale = 2.0
+explosiveness = 0.3
+randomness = 0.1
+lifetime_randomness = 0.2
+local_coords = true
+emission_shape = 2
+emission_sphere_radius = 40.0
+direction = Vector2(0, 0)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 1.0
+initial_velocity_max = 2.0
+orbit_velocity_min = -0.01
+orbit_velocity_max = 0.01
+scale_amount_min = 0.05
+scale_amount_max = 0.08
+color = Color(1.5587959, 0, 0.65430325, 0.5529412)
+color_ramp = SubResource("Gradient_wjuqk")

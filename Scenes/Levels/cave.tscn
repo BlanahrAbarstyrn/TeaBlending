@@ -2,6 +2,18 @@
 
 [ext_resource type="Texture2D" uid="uid://csmimel2suyok" path="res://Assets/TileSheets/forgotten_forest_example_tileset.png" id="1_rced4"]
 [ext_resource type="PackedScene" uid="uid://4hoey7iw1osj" path="res://Scenes/Player/player.tscn" id="1_xowot"]
+[ext_resource type="Texture2D" uid="uid://bk1c72wjer3do" path="res://Assets/Flowers/Flower-1.png" id="3_vyn35"]
+[ext_resource type="Texture2D" uid="uid://cusgnr72mw101" path="res://Assets/Flowers/Flower-2.png" id="4_nq4g5"]
+[ext_resource type="Texture2D" uid="uid://b30wd622ecmhg" path="res://Assets/Flowers/Flower-3.png" id="5_jhh1e"]
+[ext_resource type="Texture2D" uid="uid://lm5vmas3dy7d" path="res://Assets/Flowers/Flower-4.png" id="6_nl4lf"]
+[ext_resource type="Texture2D" uid="uid://bifg7f5ga3nxi" path="res://Assets/Flowers/Flower-5.png" id="7_w3s1k"]
+[ext_resource type="Texture2D" uid="uid://c23fji0d6t4mf" path="res://Assets/Flowers/Flower-6.png" id="8_ytkn5"]
+[ext_resource type="Texture2D" uid="uid://d4g8m71jxwd41" path="res://Assets/Flowers/Flower-7.png" id="9_h1mw7"]
+[ext_resource type="Texture2D" uid="uid://diuybx87t3qlh" path="res://Assets/Flowers/Flower-8.png" id="10_olpwk"]
+[ext_resource type="Texture2D" uid="uid://c0n2cb7x0tbw3" path="res://Assets/Flowers/Flower-9.png" id="11_q2mm1"]
+[ext_resource type="Texture2D" uid="uid://co2e4sfxjpnlg" path="res://Assets/Bushes/bush-1.png" id="13_r3s3y"]
+[ext_resource type="Texture2D" uid="uid://lvslsukivtwm" path="res://Assets/Bushes/bush-2.png" id="14_yqnsi"]
+[ext_resource type="PackedScene" uid="uid://b8gceea5n5612" path="res://Scenes/AnimatedFlowers/flower_10.tscn" id="15_nq4g5"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_reafc"]
 texture = ExtResource("1_rced4")
@@ -961,5 +973,63 @@ tile_set = SubResource("TileSet_n8bcc")
 tile_map_data = PackedByteArray("AAARAAkABgAAAAAAAAARAAsABgAFAAMAAAASAAkABgABAAAAAAAQAAsABgAFAAMAABASAAAABgANAAMAADARAAAABgAOAAMAADAQAAAABgAPAAMAADAPAAAABgAIAAMAADAPAAEABgAIAAIAADAOAAAABgAJAAMAADAOAAEABgAJAAIAADANAAAABgAKAAMAADANAAEABgAKAAIAADAMAAAABgALAAMAADAMAAEABgALAAIAADALAAAABgAMAAMAADALAAEABgAMAAIAADAKAAAABgANAAMAADAKAAEABgANAAIAADAJAAAABgAOAAMAADAJAAEABgAOAAIAADAIAAAABgAPAAMAADAIAAEABgAPAAIAADAHAAAABgAIAAMAADAGAAAABgAJAAMAADAFAAAABgAKAAMAADAEAAAABgALAAMAADADAAAABgAMAAMAADACAAAABgANAAMAADACAAEABgANAAIAADABAAAABgAOAAMAADABAAEABgAOAAIAADAAAAAABgAPAAMAADAAAAEABgAPAAIAADAAAAUABgAVAAAAAAAAAAYABgAVAAEAAAAAAAcABgAVAAIAAAABAAUABgAWAAAAAAABAAYABgAWAAEAAAABAAcABgAWAAIAAAACAAUABgAXAAAAAAACAAYABgAXAAEAAAACAAcABgAXAAIAAAAAAAQABgATAAEAAAABAAQABgAUAAEAAAAAAAMABgAVAAQAAAABAAMABgATAAEAAAACAAQABgAWAAIAAAACAAMABgAUAAEAAAASAAUABgAVAAAAAAARAAUABgAVAAAAABAQAAUABgAWAAAAABAPAAUABgAXAAAAABASAAYABgAVAAQAAAARAAYABgAVAAEAABAQAAYABgAWAAEAABAPAAYABgAXAAEAABAQAAcABgARAAUAAAAPAAcABgAQAAUAAAASAAsABgAGAAMAAAABAAgABgADAAAAAAABAAkABgARAAUAAAABAAsABgAHAAMAAAACAAgABgACAAAAAAACAAkABgASAAUAAAACAAsABgAFAAMAAAADAAgABgADAAAAAAADAAkABgAVAAUAAAADAAsABgAGAAMAAAAEAAsABgAHAAMAAAAFAAsABgAFAAMAAAAGAAsABgAGAAMAAAAHAAsABgAHAAMAAAAIAAsABgAHAAMAABAJAAsABgAGAAMAABAKAAsABgAFAAMAABALAAsABgAFAAMAAAAMAAsABgAGAAMAAAANAAsABgAHAAMAAAAOAAsABgAHAAMAABAPAAsABgAGAAMAABAEAAgABgAEAAAAAAAAAAgABgAQAAEAAAAAAAkABgAQAAUAAAAAAAsABgAGAAMAAAASAAEABgANAAIAADARAAEABgAOAAIAADAQAAEABgAPAAIAADAHAAEABgAIAAIAADAGAAEABgAJAAIAADAFAAEABgAKAAIAADAEAAEABgALAAIAADADAAEABgAMAAIAADAEAAkABgATAAUAAAAGAAkABgALAAAAAAAHAAkABgAMAAAAAAAIAAkABgANAAAAAAAJAAkABgAOAAAAAAAKAAkABgAPAAAAAAARAAcABgASAAUAAAASAAcABgATAAUAAAAPAAoABgALAAAAAAAQAAoABgAMAAAAAAARAAoABgANAAAAAAASAAoABgAOAAAAAAAAAAIABgATAAEAAAABAAIABgAUAAEAAAASAAIABgAVAAUAAAA=")
 tile_set = SubResource("TileSet_reafc")
 
+[node name="Flower-1" type="Sprite2D" parent="." unique_id=1746507466]
+position = Vector2(111, 105)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_vyn35")
+
+[node name="Flower-2" type="Sprite2D" parent="." unique_id=1731156531]
+position = Vector2(590, 135)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_nq4g5")
+
+[node name="Flower-3" type="Sprite2D" parent="." unique_id=59077680]
+position = Vector2(592, 266)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_jhh1e")
+
+[node name="Flower-4" type="Sprite2D" parent="." unique_id=323019583]
+position = Vector2(517, 299)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("6_nl4lf")
+
+[node name="Flower-5" type="Sprite2D" parent="." unique_id=1182195655]
+position = Vector2(557, 332)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("7_w3s1k")
+
+[node name="Flower-6" type="Sprite2D" parent="." unique_id=1624102219]
+position = Vector2(252, 42)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("8_ytkn5")
+
+[node name="Flower-7" type="Sprite2D" parent="." unique_id=624333523]
+position = Vector2(25, 233)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("9_h1mw7")
+
+[node name="Flower-8" type="Sprite2D" parent="." unique_id=2142810618]
+position = Vector2(285, 138)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("10_olpwk")
+
+[node name="Flower-9" type="Sprite2D" parent="." unique_id=1912732355]
+position = Vector2(262, 265)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("11_q2mm1")
+
+[node name="Bush-1" type="Sprite2D" parent="." unique_id=571600164]
+position = Vector2(240, 191)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("13_r3s3y")
+
+[node name="Bush-2" type="Sprite2D" parent="." unique_id=774703177]
+position = Vector2(530, 225)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("14_yqnsi")
+
 [node name="Player" parent="." unique_id=2087601550 instance=ExtResource("1_xowot")]
 position = Vector2(346, 158)
+
+[node name="Flower-10" parent="." unique_id=388813796 instance=ExtResource("15_nq4g5")]
+position = Vector2(102, 337)

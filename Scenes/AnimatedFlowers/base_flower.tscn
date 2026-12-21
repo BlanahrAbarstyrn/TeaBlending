@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dcs1ckr2fequd"]
+
+[ext_resource type="Script" uid="uid://q8fbdyji02sn" path="res://Scenes/AnimatedFlowers/base_flower.gd" id="1_jmbma"]
+[ext_resource type="PackedScene" uid="uid://b8gceea5n5612" path="res://Scenes/AnimatedFlowers/flower_10.tscn" id="1_t8qvp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n8bcc"]
+size = Vector2(45, 65)
+
+[node name="BaseFlower" type="Area2D" unique_id=1183454462]
+script = ExtResource("1_jmbma")
+
+[node name="Flower-10" parent="." unique_id=388813796 instance=ExtResource("1_t8qvp")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1700080053]
+position = Vector2(0.5, -0.5)
+shape = SubResource("RectangleShape2D_n8bcc")

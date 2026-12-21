@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://b8gceea5n5612"]
+
+[ext_resource type="Texture2D" uid="uid://dwi25qdvh4krs" path="res://Assets/Flowers/Flower-10_Sprites/Flower-10_01.png" id="1_wwm7k"]
+[ext_resource type="Texture2D" uid="uid://cdb36o0inixoc" path="res://Assets/Flowers/Flower-10_Sprites/Flower-10_02.png" id="2_5un4j"]
+[ext_resource type="Texture2D" uid="uid://bk4grc2ep25i1" path="res://Assets/Flowers/Flower-10_Sprites/Flower-10_03.png" id="3_6x65x"]
+[ext_resource type="Texture2D" uid="uid://b1ylwo7ljbcew" path="res://Assets/Flowers/Flower-10_Sprites/Flower-10_04.png" id="4_wwc5j"]
+[ext_resource type="Texture2D" uid="uid://qs4t6t5retdj" path="res://Assets/Flowers/Flower-10_Sprites/Flower-10_05.png" id="5_vx0h7"]
+[ext_resource type="PackedScene" uid="uid://coamdfmft5rm6" path="res://Scenes/AnimatedFlowers/flower_particle_effects.tscn" id="6_5un4j"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_n8bcc"]
+animations = [{
+"frames": [{
+"duration": 20.0,
+"texture": ExtResource("1_wwm7k")
+}, {
+"duration": 20.0,
+"texture": ExtResource("2_5un4j")
+}, {
+"duration": 20.0,
+"texture": ExtResource("3_6x65x")
+}, {
+"duration": 20.0,
+"texture": ExtResource("4_wwc5j")
+}, {
+"duration": 20.0,
+"texture": ExtResource("5_vx0h7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Flower-10" type="AnimatedSprite2D" unique_id=388813796]
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_n8bcc")
+autoplay = "default"
+frame = 4
+frame_progress = 1.0
+
+[node name="FlowerParticleEffects" parent="." unique_id=857549737 instance=ExtResource("6_5un4j")]
+position = Vector2(0, -18)
