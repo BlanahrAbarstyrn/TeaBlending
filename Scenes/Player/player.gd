@@ -34,6 +34,9 @@ func _input(event) -> void:
 		if detect_platform.is_colliding() == true and _crouched == true:
 			position.y += 5.0
 
+func _ready() -> void:
+	z_index = 0
+
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	velocity.y += GRAVITY * delta
@@ -48,6 +51,7 @@ func _physics_process(delta: float) -> void:
 	flip_sprite()
 	move_and_slide()
 	check_landed()
+	check_for_z_adjust()
 
 func flip_sprite() -> void:
 	if !is_still:
@@ -70,3 +74,9 @@ func handle_movement() -> void:
 			_rolling = false
 		else:
 			_rolling = true
+
+func check_for_z_adjust() -> void:
+	if !is_on_floor():
+		z_index = 1
+	else:
+		z_index = 0

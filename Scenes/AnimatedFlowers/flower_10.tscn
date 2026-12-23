@@ -10,24 +10,24 @@
 [sub_resource type="SpriteFrames" id="SpriteFrames_n8bcc"]
 animations = [{
 "frames": [{
-"duration": 20.0,
+"duration": 1.0,
 "texture": ExtResource("1_wwm7k")
 }, {
-"duration": 20.0,
+"duration": 1.0,
 "texture": ExtResource("2_5un4j")
 }, {
-"duration": 20.0,
+"duration": 1.0,
 "texture": ExtResource("3_6x65x")
 }, {
-"duration": 20.0,
+"duration": 1.0,
 "texture": ExtResource("4_wwc5j")
 }, {
-"duration": 20.0,
+"duration": 1.0,
 "texture": ExtResource("5_vx0h7")
 }],
 "loop": 1,
 "name": &"default",
-"speed": 5.0
+"speed": 1.0
 }]
 
 [node name="Flower-10" type="AnimatedSprite2D" unique_id=388813796]
