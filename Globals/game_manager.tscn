@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bv8iim8704bg7"]
+
+[ext_resource type="Script" uid="uid://xgkya5w8clu0" path="res://Globals/game_manager.gd" id="1_wj7el"]
+[ext_resource type="PackedScene" uid="uid://b1cpbb5npks32" path="res://Scenes/Levels/cave.tscn" id="2_e6ac5"]
+[ext_resource type="PackedScene" uid="uid://dmh1madf8237o" path="res://Scenes/Inventory/inventory_ui_canvas.tscn" id="3_ae4yk"]
+
+[node name="GameManager" type="Node" unique_id=962689495]
+process_mode = 3
+script = ExtResource("1_wj7el")
+
+[node name="Cave" parent="." unique_id=1628912807 instance=ExtResource("2_e6ac5")]
+process_mode = 1
+
+[node name="InventoryUiCanvas" parent="." unique_id=11689184 instance=ExtResource("3_ae4yk")]
+visible = false

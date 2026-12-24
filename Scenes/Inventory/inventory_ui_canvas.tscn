@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://dmh1madf8237o"]
+
+[ext_resource type="Script" uid="uid://dkkjahebnnv0s" path="res://Classes/InventoryUiGrid.gd" id="1_6j2u3"]
+[ext_resource type="Texture2D" uid="uid://cvxkml786i1j6" path="res://Assets/Flowers/InventoryItems/inventory_frame.png" id="1_r74he"]
+[ext_resource type="Resource" uid="uid://dlvgmaedlllrs" path="res://Scenes/Inventory/player_inventory.tres" id="2_or0wv"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pnfj2"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+texture = ExtResource("1_r74he")
+texture_margin_left = 14.0
+texture_margin_top = 14.0
+texture_margin_right = 14.0
+texture_margin_bottom = 14.0
+
+[sub_resource type="Theme" id="Theme_n8bcc"]
+PanelContainer/styles/panel = SubResource("StyleBoxTexture_pnfj2")
+
+[node name="InventoryUiCanvas" type="CanvasLayer" unique_id=11689184]
+process_mode = 3
+
+[node name="Control" type="Control" parent="." unique_id=82857943]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="Control" unique_id=1701089705]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 175
+theme_override_constants/margin_top = 125
+theme_override_constants/margin_right = 175
+theme_override_constants/margin_bottom = 125
+
+[node name="ColorRect" type="ColorRect" parent="Control/MarginContainer" unique_id=312812838]
+layout_mode = 2
+color = Color(0.10980392, 0.21960784, 0.2, 0.9098039)
+
+[node name="ItemDescription" type="Label" parent="Control/MarginContainer/ColorRect" unique_id=128442676]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 10
+text = "Description:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PanelContainer" type="PanelContainer" parent="Control/MarginContainer" unique_id=892377154]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = SubResource("Theme_n8bcc")
+
+[node name="InventoryUiGrid" type="GridContainer" parent="Control/MarginContainer/PanelContainer" unique_id=700758075]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+columns = 5
+script = ExtResource("1_6j2u3")
+data = ExtResource("2_or0wv")

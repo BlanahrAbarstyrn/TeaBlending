@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HarvestResource" format=3 uid="uid://dkjtgff6a0wcc"]
+
+[ext_resource type="Script" uid="uid://bfq7p320apoku" path="res://Classes/HarvestResource.gd" id="1_6yt80"]
+[ext_resource type="Texture2D" uid="uid://y35nrv203dbd" path="res://Assets/Flowers/InventoryItems/Inventory_Lavender.png" id="2_mevad"]
+
+[resource]
+script = ExtResource("1_6yt80")
+herb_name = "Lavender"
+herb_description = "Best self-care jack-of-all-trades remedy"
+herb_effect = "Anti-Inflammatory, Anxiety Reduction, Improves Moods, Supports Sleep"
+herb_rarity_factor = 100
+texture = ExtResource("2_mevad")
+metadata/_custom_type_script = "uid://bfq7p320apoku"
