@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c170v15v5tsi7"]
+
+[ext_resource type="Texture2D" uid="uid://c1s3voa5pnwg0" path="res://Assets/SpriteSheets/fan_pack #3n0.png" id="1_2q46s"]
+[ext_resource type="Script" uid="uid://dvp7mpbwai6xl" path="res://scripts/inventory/item_data.gd" id="1_fmph8"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2q46s"]
+atlas = ExtResource("1_2q46s")
+region = Rect2(1, 99, 28, 27)
+
+[resource]
+script = ExtResource("1_fmph8")
+id = &"key_quest_002"
+name = "Chemistry Lab Key"
+description = "Key to the chemistry lab"
+icon = SubResource("AtlasTexture_2q46s")
+item_type = 4
+is_quest_item = true
+metadata/_custom_type_script = "uid://dvp7mpbwai6xl"

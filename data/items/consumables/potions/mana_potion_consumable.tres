@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ConsumableData" format=3 uid="uid://lxkfrjowxpa3"]
+
+[ext_resource type="Texture2D" uid="uid://dipi5y847wjmi" path="res://Assets/SpriteSheets/fan_pack #3.png" id="1_ej8ai"]
+[ext_resource type="Script" uid="uid://bk5gl2gmh68ja" path="res://scripts/inventory/consumable_data.gd" id="1_oyd8k"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ej8ai"]
+atlas = ExtResource("1_ej8ai")
+region = Rect2(166, 34, 20, 30)
+
+[resource]
+script = ExtResource("1_oyd8k")
+mana_restore = 20.0
+buff_effect = &"None"
+id = &"Potion_002"
+name = "Mana Potion"
+description = "Restores a portion of mana"
+icon = SubResource("AtlasTexture_ej8ai")
+max_stack_size = 10
+value = 5
+item_type = 2
+is_consumable = true
+metadata/_custom_type_script = "uid://bk5gl2gmh68ja"

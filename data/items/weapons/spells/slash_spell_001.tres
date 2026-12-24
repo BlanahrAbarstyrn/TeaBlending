@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://bjv06uon111cg"]
+
+[ext_resource type="Script" uid="uid://yfogbjmc8pda" path="res://scripts/inventory/weapon_data.gd" id="1_p00q6"]
+[ext_resource type="Texture2D" uid="uid://dipi5y847wjmi" path="res://Assets/SpriteSheets/fan_pack #3.png" id="1_sryhm"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p00q6"]
+atlas = ExtResource("1_sryhm")
+region = Rect2(33, 64, 28, 29)
+
+[resource]
+script = ExtResource("1_p00q6")
+damage = 1.0
+damage_type = 1
+weapon_class = 1
+id = &"SlashSpell_001"
+name = "Slash Spell Level 1"
+description = "Mild attack or cutting spell"
+icon = SubResource("AtlasTexture_p00q6")
+item_type = 0
+metadata/_custom_type_script = "uid://yfogbjmc8pda"
