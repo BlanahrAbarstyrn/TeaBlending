@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ConsumableData" format=3 uid="uid://cypnrsetg3mtg"]
+
+[ext_resource type="Texture2D" uid="uid://dipi5y847wjmi" path="res://StraysparkInventorySystem/placeholder_assets/fan_pack #3.png" id="1_2vbsj"]
+[ext_resource type="Script" uid="uid://bk5gl2gmh68ja" path="res://StraysparkInventorySystem/scripts/inventory/consumable_data.gd" id="1_xk5ok"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2vbsj"]
+atlas = ExtResource("1_2vbsj")
+region = Rect2(134, 34, 20, 30)
+
+[resource]
+script = ExtResource("1_xk5ok")
+heal_amount = 10.0
+mana_restore = 1.0
+buff_effect = &"None"
+id = &"Potion_001"
+name = "Health Potion"
+description = "Restores a portion of health"
+icon = SubResource("AtlasTexture_2vbsj")
+max_stack_size = 10
+value = 5
+item_type = 2
+is_consumable = true
+metadata/_custom_type_script = "uid://bk5gl2gmh68ja"

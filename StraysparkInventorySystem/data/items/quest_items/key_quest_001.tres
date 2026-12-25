@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dokirkcjnxusq"]
+
+[ext_resource type="Texture2D" uid="uid://c1s3voa5pnwg0" path="res://StraysparkInventorySystem/placeholder_assets/fan_pack #3n0.png" id="1_a7vni"]
+[ext_resource type="Script" uid="uid://dvp7mpbwai6xl" path="res://StraysparkInventorySystem/scripts/inventory/item_data.gd" id="1_c14lc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a7vni"]
+atlas = ExtResource("1_a7vni")
+region = Rect2(33, 99, 28, 27)
+
+[resource]
+script = ExtResource("1_c14lc")
+id = &"key_quest_001"
+name = "Greenhouse Key"
+description = "Key to the greenhouse"
+icon = SubResource("AtlasTexture_a7vni")
+item_type = 4
+is_quest_item = true
+metadata/_custom_type_script = "uid://dvp7mpbwai6xl"

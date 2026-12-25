@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ArmorData" format=3 uid="uid://can26jsh4cy5f"]
+
+[ext_resource type="Script" uid="uid://bqcptow3m6afk" path="res://StraysparkInventorySystem/scripts/inventory/armor_data.gd" id="1_lf6rr"]
+[ext_resource type="Texture2D" uid="uid://dipi5y847wjmi" path="res://StraysparkInventorySystem/placeholder_assets/fan_pack #3.png" id="1_ufwd2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lf6rr"]
+atlas = ExtResource("1_ufwd2")
+region = Rect2(161, 160, 30, 32)
+
+[resource]
+script = ExtResource("1_lf6rr")
+defense = 10.0
+resistance_physical = 15.0
+resistance_magical = 15.0
+id = &"Armor_002"
+name = "Entry Armor"
+description = "Slightly better than Base Armor"
+icon = SubResource("AtlasTexture_lf6rr")
+item_type = 1
+metadata/_custom_type_script = "uid://bqcptow3m6afk"

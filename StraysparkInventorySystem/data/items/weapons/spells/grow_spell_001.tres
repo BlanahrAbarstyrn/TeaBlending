@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://deoo25nt58ir7"]
+
+[ext_resource type="Texture2D" uid="uid://dipi5y847wjmi" path="res://StraysparkInventorySystem/placeholder_assets/fan_pack #3.png" id="1_1goh4"]
+[ext_resource type="Script" uid="uid://yfogbjmc8pda" path="res://StraysparkInventorySystem/scripts/inventory/weapon_data.gd" id="1_mfbxq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n8vjh"]
+atlas = ExtResource("1_1goh4")
+region = Rect2(33, 32, 28, 29)
+
+[resource]
+script = ExtResource("1_mfbxq")
+damage = 0.0
+damage_type = 5
+weapon_class = 1
+id = &"GrowSpell_001"
+name = "Grow Spell Level 1"
+description = "Limited aid to making things grow faster"
+icon = SubResource("AtlasTexture_n8vjh")
+item_type = 0
+metadata/_custom_type_script = "uid://yfogbjmc8pda"

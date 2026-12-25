@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c5paj1g131uw3"]
+
+[ext_resource type="Texture2D" uid="uid://dipi5y847wjmi" path="res://StraysparkInventorySystem/placeholder_assets/fan_pack #3.png" id="1_6r2rr"]
+[ext_resource type="Script" uid="uid://dvp7mpbwai6xl" path="res://StraysparkInventorySystem/scripts/inventory/item_data.gd" id="2_8xkwj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_286rl"]
+atlas = ExtResource("1_6r2rr")
+region = Rect2(135, 199, 18, 18)
+
+[resource]
+script = ExtResource("2_8xkwj")
+id = &"Soul_001"
+name = "Soul Piece 1"
+description = "Collect 5 pieces for increased max health"
+icon = SubResource("AtlasTexture_286rl")
+item_type = 4
+rarity = 1
+metadata/_custom_type_script = "uid://dvp7mpbwai6xl"
