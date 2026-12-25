@@ -23,6 +23,7 @@ buses/default_bus_layout="uid://ws3xb66iwjrv"
 
 GameManager="*uid://bv8iim8704bg7"
 ItemDB="*uid://1uxt6lk1yo83"
+CraftingSystem="*uid://x6pw5lk8xl2g"
 
 [display]
 

@@ -25,14 +25,15 @@ project/
 		water.tres					DONE
 	  quest_items/
 		key_quest_item_001.tres			DONE
-		key_quest_item_002.tres
+		key_quest_item_002.tres			DONE
 	  soul_jars/						specific to this game
 		soul_001.tres					DONE
 		soul_002.tres					DONE
 	recipes/
-  systems/
+		health_potion_recipe.tres		DONE
+  systems/                              (everything in the sytems folder need to be set as Globals in Project Settings)
 	item_database.gd					DONE
-	crafting_system.gd
+	crafting_system.gd					DONE
 	save_system.gd
   scripts/
 	inventory/
@@ -42,11 +43,11 @@ project/
 	  consumable_data.gd				DONE
 	  inventory_slot_data.gd			DONE
 	  inventory.gd						DONE
-	  equipment.gd
-	  crafting_recipe.gd
-	  recipe_ingredient.gd
-	  recipe_result.gd
-	  crafting_queue.gd
+	  equipment.gd						DONE
+	  crafting_recipe.gd				DONE
+	  recipe_ingredient.gd				DONE
+	  recipe_result.gd					DONE
+	  crafting_queue.gd					start here next session
 	player/
 	  player.gd
   ui/
@@ -57,3 +58,15 @@ project/
 	  inventory_slot_ui.gd
 	  crafting_ui.tscn
 	  crafting_ui.gd
+
+Next Steps (additional mini-systems):
+	Loot tables for procedural item drops
+	Vendor/shop system with buy/sell
+	Item tooltips with stat comparisons to equipped items
+	Sort and filter options for large inventories
+	Item pickup system connecting 2D/3D world objects to inventory
+	Notification popups ("Iron Ore x 3 added" floating text)
+	
+	The inventory system is built with clean signal-based communication so
+	these mini-systems can be implemented without modifying core inventory
+	logic.

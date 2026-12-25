@@ -5,7 +5,7 @@ var _items: Dictionary = {}
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	_load_all_items("res://data/items/")
+	_load_all_items("res://StraysparkInventorySystem/data/items/")
 
 func _load_all_items(path: String) -> void:
 	var dir = DirAccess.open(path)

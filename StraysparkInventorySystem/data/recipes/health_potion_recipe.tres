@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="CraftingRecipe" format=3 uid="uid://bl4ycjlvvp3mk"]
+
+[ext_resource type="Script" uid="uid://bkf0umt4ntryw" path="res://StraysparkInventorySystem/scripts/inventory/recipe_ingredient.gd" id="1_fay2p"]
+[ext_resource type="Script" uid="uid://dx5ddyrsbta6p" path="res://StraysparkInventorySystem/scripts/inventory/recipe_result.gd" id="1_h4hpt"]
+[ext_resource type="Script" uid="uid://dymr5vhti7av8" path="res://StraysparkInventorySystem/scripts/inventory/crafting_recipe.gd" id="3_24vlk"]
+
+[sub_resource type="Resource" id="Resource_0naxm"]
+script = ExtResource("1_fay2p")
+item_id = &"LavenderHerb"
+metadata/_custom_type_script = "uid://bkf0umt4ntryw"
+
+[sub_resource type="Resource" id="Resource_bg3cs"]
+script = ExtResource("1_fay2p")
+item_id = &"water_material"
+metadata/_custom_type_script = "uid://bkf0umt4ntryw"
+
+[sub_resource type="Resource" id="Resource_8elih"]
+script = ExtResource("1_h4hpt")
+item_id = &"Potion_001"
+metadata/_custom_type_script = "uid://dx5ddyrsbta6p"
+
+[resource]
+script = ExtResource("3_24vlk")
+id = &"recipe_001"
+recipe_name = "Health Potion"
+description = "Boosts Health"
+ingredients = Array[ExtResource("1_fay2p")]([SubResource("Resource_0naxm"), SubResource("Resource_bg3cs")])
+results = Array[ExtResource("1_h4hpt")]([SubResource("Resource_8elih")])
+metadata/_custom_type_script = "uid://dymr5vhti7av8"
