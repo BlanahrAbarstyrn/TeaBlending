@@ -34,7 +34,7 @@ project/
   systems/                              (everything in the sytems folder need to be set as Globals in Project Settings)
 	item_database.gd					DONE
 	crafting_system.gd					DONE
-	save_system.gd
+	save_system.gd						start here next session
   scripts/
 	inventory/
 	  item_data.gd						DONE
@@ -47,15 +47,15 @@ project/
 	  crafting_recipe.gd				DONE
 	  recipe_ingredient.gd				DONE
 	  recipe_result.gd					DONE
-	  crafting_queue.gd					start here next session
+	  crafting_queue.gd					DONE - optional complexity, typically used in survival games and MMOs
 	player/
 	  player.gd
   ui/
 	inventory/
-	  inventory_ui.tscn
-	  inventory_ui.gd
-	  inventory_slot_ui.tscn
-	  inventory_slot_ui.gd
+	  inventory_ui.tscn					DONE
+	  inventory_ui.gd					DONE
+	  inventory_slot_ui.tscn			DONE
+	  inventory_slot_ui.gd				DONE
 	  crafting_ui.tscn
 	  crafting_ui.gd
 

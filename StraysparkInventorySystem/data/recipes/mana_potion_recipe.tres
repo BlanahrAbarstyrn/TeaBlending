@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="CraftingRecipe" format=3 uid="uid://dqt5yhqnvurac"]
+
+[ext_resource type="Script" uid="uid://bkf0umt4ntryw" path="res://StraysparkInventorySystem/scripts/inventory/recipe_ingredient.gd" id="1_k43v3"]
+[ext_resource type="Script" uid="uid://dx5ddyrsbta6p" path="res://StraysparkInventorySystem/scripts/inventory/recipe_result.gd" id="2_skt7m"]
+[ext_resource type="Script" uid="uid://dymr5vhti7av8" path="res://StraysparkInventorySystem/scripts/inventory/crafting_recipe.gd" id="3_upeya"]
+
+[sub_resource type="Resource" id="Resource_vbpbv"]
+script = ExtResource("1_k43v3")
+item_id = &"LavenderHerb"
+quantity = 3
+metadata/_custom_type_script = "uid://bkf0umt4ntryw"
+
+[sub_resource type="Resource" id="Resource_k43v3"]
+script = ExtResource("1_k43v3")
+item_id = &"water_material"
+metadata/_custom_type_script = "uid://bkf0umt4ntryw"
+
+[sub_resource type="Resource" id="Resource_53lxr"]
+script = ExtResource("2_skt7m")
+item_id = &"Potion_002"
+metadata/_custom_type_script = "uid://dx5ddyrsbta6p"
+
+[resource]
+script = ExtResource("3_upeya")
+id = &"recipe_002"
+recipe_name = "Mana Potion Recipe"
+description = "Easy recipe"
+ingredients = Array[ExtResource("1_k43v3")]([SubResource("Resource_vbpbv"), SubResource("Resource_k43v3")])
+results = Array[ExtResource("2_skt7m")]([SubResource("Resource_53lxr")])
+metadata/_custom_type_script = "uid://dymr5vhti7av8"
