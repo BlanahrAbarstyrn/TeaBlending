@@ -53,7 +53,7 @@ func load_inventory(filename: String = "inventory.json") -> Inventory:
 	var save_data = json.data
 	
 	var inventory = Inventory.new()
-	inventory.max_slots = save_data.get("slots", 20)
+	inventory.max_slots = save_data.get("max_slots", 20)
 	#inventory.max_weight = save_data.get("max_weight", 100.0)
 	inventory._initialize_slots()
 	

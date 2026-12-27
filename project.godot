@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="TeaBlending"
-run/main_scene="uid://b1cpbb5npks32"
+run/main_scene="uid://bv8iim8704bg7"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
@@ -21,10 +21,10 @@ buses/default_bus_layout="uid://ws3xb66iwjrv"
 
 [autoload]
 
-GameManager="*uid://bv8iim8704bg7"
 ItemDB="*uid://1uxt6lk1yo83"
 SaveSystem="*uid://qsvswyv364vf"
 CraftingSystem="*uid://x6pw5lk8xl2g"
+GameManager="*uid://bv8iim8704bg7"
 
 [display]
 
@@ -82,7 +82,7 @@ fall_through_platform={
 , Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":2,"pressure":0.0,"pressed":true,"script":null)
 ]
 }
-inventory={
+toggle_inventory={
 "deadzone": 0.2,
 "events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":73,"key_label":0,"unicode":105,"location":0,"echo":false,"script":null)
 , Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":6,"pressure":0.0,"pressed":true,"script":null)

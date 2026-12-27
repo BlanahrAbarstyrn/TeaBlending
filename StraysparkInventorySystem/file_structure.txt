@@ -49,7 +49,9 @@ project/
 	  recipe_result.gd					DONE
 	  crafting_queue.gd					DONE - optional complexity, typically used in survival games and MMOs
 	player/
-	  player.gd							start here next session
+	  player.gd							to keep composition, so system can be transferred to future projects
+										I'm creating a player_inventory.gd scene that extends Node for this
+										script - the node is to be instantiated on player as a child node
   ui/
 	inventory/
 	  inventory_ui.tscn					DONE

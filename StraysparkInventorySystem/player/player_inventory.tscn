@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bl0dswpttuqpw"]
+
+[ext_resource type="Script" uid="uid://kb5q3twf14f" path="res://StraysparkInventorySystem/player/player_inventory.gd" id="1_w7e8r"]
+
+[node name="PlayerInventory" type="Node" unique_id=1536598503]
+script = ExtResource("1_w7e8r")

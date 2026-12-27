@@ -24,6 +24,7 @@ func setup(inventory: Inventory) -> void:
 
 func _build_grid() -> void:
 	# Clear existing
+	#print("UI ready: ", is_node_ready())
 	for child in grid.get_children():
 		child.queue_free()
 	_slot_uis.clear()

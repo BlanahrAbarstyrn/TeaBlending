@@ -15,7 +15,8 @@ layout_mode = 2
 
 [node name="QuantityLabel" type="Label" parent="." unique_id=1280807710]
 layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
 
 [node name="Highlight" type="ColorRect" parent="." unique_id=701049674]
-visible = false
 layout_mode = 2

@@ -11,6 +11,9 @@ signal slot_drag_started(slot_index: int)
 var slot_index: int = -1
 var _slot_data: InventorySlotData
 
+func _ready() -> void:
+	highlight.hide()
+
 func setup(index: int, slot_data: InventorySlotData) -> void:
 	slot_index = index
 	_slot_data = slot_data
@@ -21,13 +24,16 @@ func refresh() -> void:
 		icon.texture = null
 		quantity_label.visible = false
 		tooltip_text = ""
-	else:
-		icon.texture = _slot_data.item.icon
+		return
+	
+	icon.texture = _slot_data.item.icon
+	
 	if _slot_data.quantity > 1:
 		quantity_label.text = str(_slot_data.quantity)
 		quantity_label.visible = true
 	else:
 		quantity_label.visible = false
+	
 	tooltip_text = _slot_data.item.get_tooltip_text()
 
 func set_highlighted(enabled: bool) -> void:

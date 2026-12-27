@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cvuqpw0pdurra" path="res://Scenes/Player/player.gd" id="1_a3d8c"]
 [ext_resource type="Texture2D" uid="uid://bd0gwamnp8eab" path="res://Assets/SpriteSheets/hero.png" id="1_uvnfx"]
+[ext_resource type="PackedScene" uid="uid://bl0dswpttuqpw" path="res://StraysparkInventorySystem/player/player_inventory.tscn" id="3_xpcdj"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n8bcc"]
 radius = 7.0
@@ -262,3 +263,5 @@ bus = &"SFX"
 [node name="DetectPlatform" type="RayCast2D" parent="." unique_id=1617006666]
 target_position = Vector2(0, 5)
 collision_mask = 4
+
+[node name="PlayerInventory" parent="." unique_id=1536598503 instance=ExtResource("3_xpcdj")]
