@@ -49,15 +49,15 @@ project/
 	  recipe_result.gd					DONE
 	  crafting_queue.gd					DONE - optional complexity, typically used in survival games and MMOs
 	player/
-	  player.gd
+	  player.gd							start here next session
   ui/
 	inventory/
 	  inventory_ui.tscn					DONE
 	  inventory_ui.gd					DONE
 	  inventory_slot_ui.tscn			DONE
 	  inventory_slot_ui.gd				DONE
-	  crafting_ui.tscn					setup not provided in guide
-	  crafting_ui.gd					start here next session
+	  crafting_ui.tscn					setup not provided in guide, best attempt made to backwards engineer
+	  crafting_ui.gd					DONE
 
 Next Steps (additional mini-systems):
 	Loot tables for procedural item drops
