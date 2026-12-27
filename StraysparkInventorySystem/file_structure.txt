@@ -31,10 +31,10 @@ project/
 		soul_002.tres					DONE
 	recipes/
 		health_potion_recipe.tres		DONE
-  systems/                              (everything in the sytems folder need to be set as Globals in Project Settings)
+  systems/                              (everything in the sytems folder needs to be set as Globals in Project Settings)
 	item_database.gd					DONE
 	crafting_system.gd					DONE
-	save_system.gd						start here next session
+	save_system.gd						DONE
   scripts/
 	inventory/
 	  item_data.gd						DONE
@@ -56,8 +56,8 @@ project/
 	  inventory_ui.gd					DONE
 	  inventory_slot_ui.tscn			DONE
 	  inventory_slot_ui.gd				DONE
-	  crafting_ui.tscn
-	  crafting_ui.gd
+	  crafting_ui.tscn					setup not provided in guide
+	  crafting_ui.gd					start here next session
 
 Next Steps (additional mini-systems):
 	Loot tables for procedural item drops
