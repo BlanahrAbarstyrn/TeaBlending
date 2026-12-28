@@ -11,7 +11,10 @@ script = ExtResource("1_wlt21")
 layout_mode = 2
 
 [node name="Icon" type="TextureRect" parent="MarginContainer" unique_id=1685360662]
+custom_maximum_size = Vector2(48, 48)
+propagate_maximum_size = true
 layout_mode = 2
+stretch_mode = 2
 
 [node name="QuantityLabel" type="Label" parent="." unique_id=1280807710]
 layout_mode = 2

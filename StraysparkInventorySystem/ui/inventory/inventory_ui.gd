@@ -10,6 +10,9 @@ var _slot_scene: PackedScene = preload("uid://ce2cy8xuxs1iq")
 var _slot_uis: Array[InventorySlotUI] = []
 var _drag_from_index: int = -1
 
+func _ready() -> void:
+	hide()
+
 func setup(inventory: Inventory) -> void:
 	_inventory = inventory
 	

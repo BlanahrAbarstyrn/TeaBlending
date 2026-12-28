@@ -41,6 +41,7 @@ func _give_starter_items() -> void:
 	var first_chest_armor = ItemDB.get_item(&"Armor_001")
 	var health_potion = ItemDB.get_item(&"Potion_001")
 	var first_herb = ItemDB.get_item(&"LavenderHerb")
+	var first_material = ItemDB.get_item(&"water_material")
 	
 	if first_chest_armor:
 		inventory.add_item(first_chest_armor, 1)
@@ -48,6 +49,8 @@ func _give_starter_items() -> void:
 		inventory.add_item(health_potion, 3)
 	if first_herb:
 		inventory.add_item(first_herb, 5)
+	if first_material:
+		inventory.add_item(first_material, 5)
 
 func _on_equipment_stats_changed() -> void:
 	var stats = equipment.get_total_stats()

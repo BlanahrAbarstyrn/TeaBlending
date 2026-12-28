@@ -13,6 +13,9 @@ var _recipes: Array[CraftingRecipe] = []
 var _selected_recipe: CraftingRecipe = null
 var _current_station: StringName = &""
 
+func _ready() -> void:
+	hide()
+
 func setup(crafting_system: CraftingSystem, inventory: Inventory, station: StringName = &"") -> void:
 	_crafting_system = crafting_system
 	_inventory = inventory
@@ -105,4 +108,7 @@ func _on_craft_pressed() -> void:
 	if success:
 		_build_recipe_list() # Refresh availability
 		_update_details() # Refresh ingredient counts
-	pass
+
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("toggle_crafting"):
+		visible = not visible

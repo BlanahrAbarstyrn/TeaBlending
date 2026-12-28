@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://xgkya5w8clu0" path="res://Globals/game_manager.gd" id="1_wj7el"]
 [ext_resource type="PackedScene" uid="uid://b1cpbb5npks32" path="res://Scenes/Levels/cave.tscn" id="2_e6ac5"]
 [ext_resource type="PackedScene" uid="uid://c5rsgjsjmjlq4" path="res://StraysparkInventorySystem/ui/inventory/inventory_ui.tscn" id="3_e6ac5"]
+[ext_resource type="PackedScene" uid="uid://bxec27octktk8" path="res://StraysparkInventorySystem/ui/inventory/crafting_ui.tscn" id="4_ae4yk"]
 
 [node name="GameManager" type="Node" unique_id=962689495]
 process_mode = 3
@@ -12,5 +13,6 @@ script = ExtResource("1_wj7el")
 process_mode = 1
 
 [node name="InventoryUI" parent="." unique_id=517946723 instance=ExtResource("3_e6ac5")]
-visible = false
 z_index = 20
+
+[node name="CraftingUI" parent="." unique_id=1881916442 instance=ExtResource("4_ae4yk")]
