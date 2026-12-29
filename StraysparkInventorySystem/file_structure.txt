@@ -60,6 +60,8 @@ project/
 	  inventory_slot_ui.gd				DONE
 	  crafting_ui.tscn					setup not provided in guide, best attempt made to backwards engineer
 	  crafting_ui.gd					DONE
+	  equipment_ui.tscn					setup not provided in guide
+	  equipment_ui.gd					setup not provided in guide
 
 Next Steps (additional mini-systems):
 	Loot tables for procedural item drops
