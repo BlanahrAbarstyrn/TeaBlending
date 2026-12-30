@@ -104,6 +104,8 @@ func _use_consumable(slot_index: int) -> void:
 		print("Used %s: heal=%f mana=%f" % [
 			consumable.name, consumable.heal_amount, consumable.mana_restore
 		])
+		
+	_inventory.remove_item_at(slot_index, 1) # missed this line first time through guide?
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("toggle_inventory"):

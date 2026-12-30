@@ -47,6 +47,9 @@ func unequip(slot_name: StringName) -> ItemData:
 func get_equipped(slot_name: StringName) -> ItemData:
 	return _slots.get(slot_name)
 
+func is_slot_empty(slot_name: StringName) -> bool:  # did I miss this first time through or is it newly added?
+	return _slots.get(slot_name) == null
+
 func _can_equip_in_slot(slot_name: StringName, item: ItemData) -> bool:
 	if item == null:
 		return true # Unequipping is always valid
@@ -69,6 +72,31 @@ func _can_equip_in_slot(slot_name: StringName, item: ItemData) -> bool:
 		&"accessory_1", &"accessory_2":
 			return item.item_type == ItemData.ItemType.MISC # Simplification
 	return false
+
+## Calculate total stat bonuses from all equipment - func newly added to guide 12/29
+func get_total_stats() -> Dictionary:
+	var stats = {
+		"damage": 0.0,
+		"defense": 0.0,
+		"attack_speed": 0.0,
+		"resistance_physical": 0.0,
+		"resistence_magical": 0.0,
+	}
+	
+	for slot_name in _slots:
+		var item = _slots[slot_name]
+		if item == null:
+			continue
+		
+		if item is WeaponData:
+			stats["damage"] += item.damage
+			stats["attack_speed"] += item.attack_speed
+		elif item is ArmorData:
+			stats["defense"] += item.defense
+			stats["resistance_physical"] += item.resistance_physical
+			stats["resistence_magical"] += item.resistance_magical
+	
+	return stats
 
 # Usage example -- equip from inventory
 func equip_from_inventory(inventory: Inventory, slot_index: int, 

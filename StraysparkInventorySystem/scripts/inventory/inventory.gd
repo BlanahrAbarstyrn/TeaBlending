@@ -194,7 +194,8 @@ func split_stack(slot_index: int) -> int:
 	var slot = slots[slot_index]
 	if slot.is_empty() or slot.quantity <= 1:
 		return -1
-		
+	
+	#Find an empty slot
 	var empty_index = -1
 	for i in slots.size():
 		if slots[i].is_empty():

@@ -9,6 +9,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 script = ExtResource("1_exoff")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=2129737646]
@@ -18,6 +19,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 
 [node name="HSplitContainer" type="HSplitContainer" parent="PanelContainer" unique_id=895536721]
 layout_mode = 2
