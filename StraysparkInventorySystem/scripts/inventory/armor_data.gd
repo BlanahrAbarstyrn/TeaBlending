@@ -8,6 +8,6 @@ extends ItemData
 
 enum ArmorSlot { HEAD, CHEST, LEGS, FEET, HANDS, SHIELD }
 
-func _init() -> void:
-	item_type = ItemType.ARMOR
-	max_stack_size = 1
+#func _init() -> void:
+	#item_type = ItemType.ARMOR
+	#max_stack_size = 1

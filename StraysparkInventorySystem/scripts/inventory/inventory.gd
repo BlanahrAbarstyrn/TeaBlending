@@ -1,4 +1,4 @@
-class_name Inventory
+#class_name Inventory
 extends Resource
 
 signal item_added(slot_index: int)
