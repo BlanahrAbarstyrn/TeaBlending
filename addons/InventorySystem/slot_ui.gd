@@ -221,7 +221,7 @@ func create_drag_preview(item: ItemData, preview_count: int) -> Control:
 	var preview: Panel = Panel.new()
 	preview.custom_minimum_size = Vector2(52.0, 52.0)
 	preview.size = Vector2(52.0, 52.0)
-	preview.mouse_filster = Control.MOUSE_FILTER_IGNORE
+	preview.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	
 	var style: StyleBoxFlat = StyleBoxFlat.new()
 	style.bg_color = Color(0.15, 0.18, 0.25, 0.85)

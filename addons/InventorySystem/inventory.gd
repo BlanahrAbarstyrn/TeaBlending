@@ -251,6 +251,10 @@ func move_slot_between(from_index: int, target_inventory: Inventory, to_index: i
 	_emit_pair_change(from_index, target_inventory, to_index)
 	return true
 
+## Splits half (rounded up) of from_index into to_index, or the first empty slot if to_index == -1.
+func split_stack(from_index: int, to_index: int = -1) -> bool:
+	return split_stack_between(from_index, self, to_index)
+
 ## Splits half (rounded up) of from_index into target_inventory[to_index] (or first empty slot if -1).
 ## Merges into an occupied slot only if it holds the same item with room below max_stack.
 func split_stack_between(from_index: int, target_inventory: Inventory, to_index: int = -1) -> bool: 

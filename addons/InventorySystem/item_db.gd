@@ -44,6 +44,13 @@ static func _register_built_in_items() -> void:
 			Color(0.76, 0.20, 0.68, 1.0)
 		),
 		ItemData.new(
+			&"sword",
+			"Iron Sword",
+			"Balanced steel blade for close combat.",
+			1,
+			Color(0.32, 0.58, 0.82, 1.0)
+			),
+		ItemData.new(
 			&"torch",
 			"Torch",
 			"Pitch-soaked torch that lights dark passages.",
